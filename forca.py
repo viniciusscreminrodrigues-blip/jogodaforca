@@ -1,7 +1,14 @@
 import random
 
 # Lista de palavras
-palavras = ['python', 'forca', 'programacao', 'variavel']
+palavras = [
+    'python', 
+    'forca', 
+    'programacao', 
+    'variavel',
+    'carro',
+    'caminhão',
+    ]
 
 # Escolhe palavra aleatória
 palavra_secreta = random.choice(palavras)
